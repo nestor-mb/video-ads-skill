@@ -1,0 +1,16 @@
+[
+  {
+    "id": "01",
+    "title": "Packed by hand",
+    "format": "process",
+    "scenes": [
+      {"clip": "packing.mp4", "from": 0, "seconds": 3, "caption": "This order is about to leave"},
+      {"clip": "packing.mp4", "from": 6, "seconds": 3, "caption": "We pack every one by hand"},
+      {"clip": "box.mp4", "from": 0, "seconds": 3, "caption": "yourshop.com"}
+    ],
+    "versions": [
+      {"key": "a", "voice": "warm", "label": "Story", "script": "This order is about to leave. We packed it by hand, like all of them. Next stop, your place."},
+      {"key": "b", "voice": "warm", "label": "Captions read aloud", "script": ["This order is about to leave.", "We pack every one by hand.", "Your shop dot com."]}
+    ]
+  }
+]

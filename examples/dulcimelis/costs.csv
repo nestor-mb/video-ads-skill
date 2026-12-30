@@ -1,0 +1,99 @@
+ad,title,kept,tokens,credits,claude_EUR,elevenlabs_EUR,total_EUR
+1A,"Honey pouring, version A",yes,1311175,550,0.96,0.11,1.07
+1B,"Honey pouring, version B",yes,1093522,338,0.81,0.07,0.88
+1C,"Honey pouring, version C",yes,1305162,544,0.96,0.11,1.07
+3A,"The honeycomb, version A",yes,1018966,265,0.76,0.05,0.82
+3B,"The honeycomb, version B",yes,1201747,443,0.89,0.09,0.98
+3C,"The honeycomb, version C",yes,1057447,303,0.79,0.06,0.85
+4,"A real order, short cut",yes,745998,0,0.57,0.00,0.57
+5,Pack an order with us,yes,1504778,738,1.10,0.14,1.24
+6,What customers say when they open the box,yes,1212569,454,0.90,0.09,0.99
+7,From the hive to your home,yes,1223392,464,0.90,0.09,1.00
+8,Which one is the lavender?,yes,1028586,275,0.77,0.05,0.82
+9,Guess what this is,yes,1397755,634,1.02,0.12,1.15
+10,"One kilo, start to finish",yes,1132002,375,0.84,0.07,0.91
+11,The shopping list,no,1147634,391,0.85,0.08,0.93
+12,Which size suits you?,no,1123584,367,0.84,0.07,0.91
+13,It has gone hard,yes,1467500,702,1.07,0.14,1.21
+14,We make the box ourselves,yes,1101939,346,0.82,0.07,0.89
+15,Bees drinking from a hand,yes,1388135,624,1.02,0.12,1.14
+16,Since 1920,yes,1198139,440,0.89,0.09,0.97
+17,Why are some light and some dark?,yes,1409780,646,1.03,0.13,1.16
+18,True or false?,yes,1271492,511,0.94,0.10,1.04
+19,Who is behind it?,no,1008144,255,0.76,0.05,0.81
+20,Closed by hand,yes,2519690,1725,1.80,0.34,2.14
+21,Three kilos in 12 seconds,yes,1187317,429,0.88,0.08,0.96
+22,Why so much paper?,yes,1246239,486,0.92,0.10,1.02
+23,Ingredients,yes,1008144,255,0.76,0.05,0.81
+24,Runny or creamy?,yes,1386932,623,1.02,0.12,1.14
+25,How long it lasts at home,no,1034599,281,0.77,0.06,0.83
+26,Honey that tastes of honey,yes,1247442,488,0.92,0.10,1.02
+27,This isn't plastic,yes,1030991,277,0.77,0.05,0.83
+28,Beeswax candles,no,1046624,292,0.78,0.06,0.84
+29,A swarm in the tree,yes,1178899,421,0.87,0.08,0.96
+30,Honey from the fair,yes,1338832,577,0.98,0.11,1.10
+31,"Winner, opening 1: ""If you buy honey online...""",yes,745998,0,0.57,0.00,0.57
+32,"Winner, opening 2: ""Why three at a time?""",yes,745998,0,0.57,0.00,0.57
+33,"Winner, opening 3: ""Nobody shows you how...""",yes,745998,0,0.57,0.00,0.57
+34,"Winner, opening 4: ""How we ship glass""",yes,745998,0,0.57,0.00,0.57
+35,"Winner, opening 5: ""You've just ordered honey""",yes,745998,0,0.57,0.00,0.57
+36,From flower to jar,yes,1534840,767,1.12,0.15,1.27
+37,The scale reaches one kilo,yes,1460285,695,1.07,0.14,1.20
+38,The wax cap,no,1233012,474,0.91,0.09,1.00
+39,Orange blossom,yes,1419400,655,1.04,0.13,1.17
+40,With a brush and no rush,no,1195734,437,0.89,0.09,0.97
+41,Three bees on a hand,yes,1366490,603,1.00,0.12,1.12
+42,When is a honeycomb full?,yes,745998,0,0.57,0.00,0.57
+43,Our best-selling pack,yes,745998,0,0.57,0.00,0.57
+44,Which size goes with you?,yes,745998,0,0.57,0.00,0.57
+45,A 100-year-old hive,yes,745998,0,0.57,0.00,0.57
+46,Ask this before you buy honey,yes,745998,0,0.57,0.00,0.57
+47,3 reasons to buy from the maker,yes,745998,0,0.57,0.00,0.57
+48,Has nobody opened your jar?,yes,745998,0,0.57,0.00,0.57
+49,Lavender: how we prepare it,yes,745998,0,0.57,0.00,0.57
+50,Turn up the volume,yes,745998,0,0.57,0.00,0.57
+51,What to give your wedding guests,yes,745998,0,0.57,0.00,0.57
+52,"Communion favours, made by hand",yes,745998,0,0.57,0.00,0.57
+53,From honeycomb to box in a minute,yes,745998,0,0.57,0.00,0.57
+54,"Three honeys, one family",yes,745998,0,0.57,0.00,0.57
+55,A letter from the family,no,745998,0,0.57,0.00,0.57
+56,Don't throw away the empty jar,no,745998,0,0.57,0.00,0.57
+57,Turn your honey jar around,yes,1260670,501,0.93,0.10,1.03
+58,We don't make millions of jars,yes,988904,236,0.74,0.05,0.79
+59,Still no Epiphany gift?,no,745998,0,0.57,0.00,0.57
+60,What a hive sounds like,yes,745998,0,0.57,0.00,0.57
+61,How much honey does a bee make in its life?,yes,972069,220,0.73,0.04,0.77
+62,"No ruler, no mould",yes,975676,223,0.73,0.04,0.78
+63,Do you know which country your honey is from?,yes,745998,0,0.57,0.00,0.57
+64,Between ordering and opening,yes,745998,0,0.57,0.00,0.57
+65,A present that doesn't come from a factory,yes,745998,0,0.57,0.00,0.57
+66,How a beeswax candle is made,no,745998,0,0.57,0.00,0.57
+67,What do bees do in winter?,no,991309,239,0.74,0.05,0.79
+68,Have you searched for this too?,yes,1017764,264,0.76,0.05,0.81
+69,Why would I want 3 kilos of honey?,no,745998,0,0.57,0.00,0.57
+70,Tell me your breakfast and I'll tell you your honey,yes,981689,229,0.74,0.05,0.78
+71,From 1920 to today,no,745998,0,0.57,0.00,0.57
+72,Their work and ours,no,954031,202,0.72,0.04,0.76
+73,How many bees can you see?,no,913146,163,0.69,0.03,0.72
+74,Don't buy our honey if...,no,972069,220,0.73,0.04,0.77
+75,How many flowers fit in this kilo?,yes,978081,226,0.73,0.04,0.78
+76,Where does this video start?,yes,745998,0,0.57,0.00,0.57
+77,"Honey colour, explained",yes,1098332,343,0.82,0.07,0.89
+78,The ruler that measures honey colour,no,1086307,331,0.81,0.07,0.87
+79,"Same honey, two colours",yes,1095927,340,0.82,0.07,0.88
+80,"True or false, explained",yes,1170482,413,0.87,0.08,0.95
+81,Honeycomb: true or false,yes,1099534,344,0.82,0.07,0.89
+82,Raw honey: true or false,yes,1085104,330,0.81,0.06,0.87
+83,Told by the bee,yes,1163267,406,0.86,0.08,0.94
+84,From the jar back to the flower,yes,1135609,379,0.84,0.07,0.92
+85,How nectar becomes honey,yes,1218582,460,0.90,0.09,0.99
+86,Go to the kitchen and get your jar,yes,1059852,305,0.79,0.06,0.85
+87,The question nobody asks their honey,yes,1112762,357,0.83,0.07,0.90
+88,Three things to check on the label,yes,1091117,336,0.81,0.07,0.88
+89,Don't buy our honey if you're in a hurry,yes,1101939,346,0.82,0.07,0.89
+90,Don't buy our honey if you only want to sweeten,yes,1097129,341,0.82,0.07,0.88
+91,Don't buy our honey if you won't share it,no,1080294,325,0.81,0.06,0.87
+92,The bee follows its honey,no,1240227,481,0.92,0.09,1.01
+93,The bee inspector,yes,1213772,455,0.90,0.09,0.99
+94,Told by the jar,yes,1175292,417,0.87,0.08,0.95
+TOTAL,,77,101749802,28579,76.02,5.61,81.63

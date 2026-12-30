@@ -1,0 +1,14 @@
+{
+  "name": "Your brand",
+  "colors": {"box": "#FFFFFF", "text": "#222222"},
+  "font": "DejaVuSans-Bold.ttf",
+  "language_code": "en",
+  "model_id": "eleven_v4",
+  "voice_settings": {"stability": 0.5, "similarity_boost": 0.75},
+  "voices": {
+    "warm": {"id": "PASTE_A_VOICE_ID", "name": "Name of the voice in ElevenLabs"},
+    "deep": {"id": "PASTE_ANOTHER_VOICE_ID", "name": "Name of the voice in ElevenLabs"}
+  },
+  "facts": ["Only claims you can prove. The scripts can't use anything that isn't here."],
+  "never_say": ["Claims, words or offers you don't want in an ad"]
+}

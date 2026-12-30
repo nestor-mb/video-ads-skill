@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose your favourite ads</title>
+<style>
+:root{--bg:#faf8f3;--ink:#25322b;--line:#cfd0c4;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,sans-serif;padding-bottom:90px}
+header,main{max-width:1080px;margin:auto;padding:20px 16px 8px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px}h2{font-size:19px;line-height:1.25;margin:0;overflow-wrap:anywhere}
+p{margin:0 0 12px;max-width:62ch}
+input,textarea,button{font:inherit;color:inherit}
+input,textarea{width:100%;border:1px solid #8c9388;border-radius:8px;background:#fff;padding:10px 12px}
+#name{max-width:320px;display:block;margin-top:4px}
+button{cursor:pointer;border:1px solid var(--ink);background:transparent;border-radius:8px;padding:9px 14px;min-height:44px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid #c98a1b;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+#filters{margin-top:16px}
+main{display:grid;gap:28px 24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+article{display:flex;flex-direction:column;gap:10px;min-width:0}article[hidden]{display:none}
+video{width:100%;aspect-ratio:9/16;background:#222;border-radius:10px;object-fit:contain}
+#bar{position:fixed;inset:auto 0 0;background:var(--ink);color:var(--bg);padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}
+#bar button{border-color:var(--bg)}
+</style></head><body>
+<header><h1>Which ads do you like most?</h1>
+<p>Write your name, watch as many as you want and mark your favourites. If something doesn't convince you, say why below the video.</p>
+<label>Your name<input id="name" autocomplete="given-name" maxlength="40"></label>
+<div class="row" id="filters"></div></header>
+<main id="list"></main>
+<div id="bar"><span id="status" role="status"></span><button id="save">Download my opinions</button></div>
+<script>
+const DATA=__DATA__;
+const $=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c);return e},id=x=>document.getElementById(x);
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch{return false}}};
+const base='ad-review:'+DATA.brand+':';
+let name=store.get(base+'name')||'',mine={},filter='all';const cards={};
+const load=()=>{try{mine=JSON.parse(store.get(base+name.trim().toLowerCase()))||{}}catch{mine={}}};
+const status=t=>id('status').textContent=t||'Saved on this device. When you finish, download your opinions and send the file.';
+const get=a=>({favourites:[],discard:false,comment:'',...mine[a]});
+function change(a,p){
+  if(!name.trim()){id('name').focus();status('Write your name first, at the top.');return}
+  mine[a]={...get(a),...p};
+  status(store.set(base+name.trim().toLowerCase(),JSON.stringify(mine))?'':'This browser is not saving. Download your opinions before you close the page.');paint(a)}
+function paint(a){const c=cards[a],o=get(a);
+  c.favs.forEach(([k,b,l])=>{const on=o.favourites.includes(k);b.setAttribute('aria-pressed',on);b.textContent=(on?'♥ ':'♡ ')+(l||'Favourite')});
+  c.out.setAttribute('aria-pressed',o.discard);if(document.activeElement!==c.ta)c.ta.value=o.comment}
+function show(){for(const a in cards){const o=get(a);cards[a].el.hidden=filter==='fav'?!o.favourites.length:filter==='todo'?!!(o.favourites.length||o.discard||o.comment):false;if(cards[a].el.hidden)cards[a].vi.pause()}
+  [...id('filters').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===filter))}
+[['all','All ('+DATA.ads.length+')'],['todo','Not reviewed yet'],['fav','My favourites']].forEach(([k,t])=>{const b=$('button',{textContent:t,onclick(){filter=k;show()}});b.dataset.k=k;id('filters').append(b)});
+DATA.ads.forEach(ad=>{const a=ad.id,vi=$('video',{controls:true,preload:'none',playsInline:true});vi.setAttribute('aria-label',ad.title);
+  const pick=v=>{vi.poster='v/'+v.file+'.jpg';vi.src='v/'+v.file+'.mp4'};pick(ad.versions[0]);
+  vi.addEventListener('play',()=>Object.values(cards).forEach(c=>c.vi!==vi&&c.vi.pause()));
+  const el=$('article',{},vi,$('h2',{textContent:a+'. '+ad.title}));
+  if(ad.versions.length>1){const bs=ad.versions.map((v,i)=>{const b=$('button',{textContent:'▶ '+v.label,onclick(){bs.forEach(x=>x.setAttribute('aria-pressed',x===b));pick(v);vi.play().catch(()=>{})}});b.setAttribute('aria-pressed',i===0);return b});el.append($('div',{className:'row'},...bs))}
+  const favs=ad.versions.map(v=>[v.key,$('button',{onclick(){const f=get(a).favourites;change(a,{favourites:f.includes(v.key)?f.filter(x=>x!==v.key):[...f,v.key]})}}),v.label]);
+  const out=$('button',{textContent:'Discard',onclick(){change(a,{discard:!get(a).discard})}});
+  const ta=$('textarea',{rows:2,maxLength:1000,placeholder:'What do you think?'});ta.setAttribute('aria-label','Comment on '+ad.title);ta.oninput=()=>change(a,{comment:ta.value});
+  el.append($('div',{className:'row'},...favs.map(f=>f[1]),out),ta);id('list').append(el);cards[a]={el,vi,favs,out,ta}});
+id('name').value=name;
+id('name').onchange=()=>{name=id('name').value;store.set(base+'name',name);load();DATA.ads.forEach(x=>paint(x.id));show();status()};
+id('save').onclick=()=>{if(!name.trim()){id('name').focus();return status('Write your name first, at the top.')}
+  const url=URL.createObjectURL(new Blob([JSON.stringify({name:name.trim(),opinions:mine},null,1)],{type:'application/json'}));
+  $('a',{href:url,download:'opinions-'+(name.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-')||'me')+'.json'}).click();setTimeout(()=>URL.revokeObjectURL(url),5000)};
+load();DATA.ads.forEach(x=>paint(x.id));show();status();
+</script></body></html>
