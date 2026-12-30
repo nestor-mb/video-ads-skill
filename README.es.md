@@ -82,7 +82,7 @@ Eso no lo puede prometer nadie. Publica unos pocos gratis, compáralos y paga so
 
 ## Estado
 
-Es la primera versión. He probado el montaje y la página de votos con vídeos de prueba y audio simulado, pero no el proceso completo con llamadas reales a ElevenLabs desde este repo. Si algo falla, [abre una incidencia](https://github.com/nestor-mb/video-ads-skill/issues).
+Es la primera versión. Si algo falla, [abre una incidencia](https://github.com/nestor-mb/video-ads-skill/issues).
 
 ## Quién lo ha hecho
 

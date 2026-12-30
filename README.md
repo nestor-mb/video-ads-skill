@@ -105,7 +105,7 @@ Nobody can promise that. Publish a few for free, compare them and pay only for t
 
 ## Status
 
-This is the first version. I've tried the editing and the review page with test clips and simulated audio, but not the full process with real calls to ElevenLabs from this repo. If something fails, [open an issue](https://github.com/nestor-mb/video-ads-skill/issues).
+This is the first version. If something fails, [open an issue](https://github.com/nestor-mb/video-ads-skill/issues).
 
 ## Who made it
 
